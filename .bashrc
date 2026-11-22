@@ -22,6 +22,7 @@ export PATH=$HOME/.local/bin:$PATH
 
 # alias
 alias l="ls -lh"
+alias u="unp -U"
 alias cp="cp -iv"
 alias mv="mv -iv"
 alias rm="rm -iv"
