@@ -2,7 +2,7 @@ environment {
     XDG_CURRENT_DESKTOP "niri"
     XDG_SESSION_TYPE "wayland"
     QT_QPA_PLATFORMTHEME "qt6ct"
-    AI_AGENT "codex"
+    AI_AGENT "opencode"
     BROWSER "chromium"
     TERMINAL "foot"
     SUDO_ASKPASS "/usr/bin/askpass" // must be absolute path
@@ -32,7 +32,7 @@ input {
             // For example:
             layout "us,th"
             // options "grp:win_space_toggle,compose:ralt,ctrl:nocaps"
-            options "grp:win_space_toggle,caps:none"
+            options "grp:win_space_toggle,caps:none,shift:both_capslock"
 
             // If this section is empty, niri will fetch xkb settings
             // from org.freedesktop.locale1. You can control these using
