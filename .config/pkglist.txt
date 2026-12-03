@@ -23,7 +23,6 @@ docker-dinit
 efibootmgr
 elogind-dinit
 fastfetch
-flameshot
 foot
 fprintd
 fuse2
@@ -46,6 +45,7 @@ linux-firmware
 linux-headers
 mako
 man-db
+mermaid-cli
 mpv
 neovim
 noto-fonts
@@ -62,11 +62,13 @@ papirus-icon-theme
 pcmanfm
 pipewire-alsa
 pipewire-pulse
+presenterm
 qemu-full
 qt6ct
 retroarch
 retroarch-assets-ozone
 retroarch-assets-xmb
+rex
 ripgrep
 rofimoji
 seatd

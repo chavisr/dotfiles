@@ -12,9 +12,7 @@
 }
 
 window#waybar {
-    /* background-color: @black; */
     background-color: @black;
-    /* border-bottom: 3px solid rgba(100, 114, 125, 1); */
     color: @white;
     transition-property: background-color;
     transition-duration: .5s;
@@ -24,30 +22,8 @@ window#waybar.hidden {
     opacity: 0.2;
 }
 
-/*
-window#waybar.empty {
-    background-color: transparent;
-}
-window#waybar.solo {
-    background-color: #FFFFFF;
-}
-*/
-
-window#waybar.termite {
-    background-color: #3F3F3F;
-}
-
-window#waybar.chromium {
-    background-color: #000000;
-    border: none;
-}
-
 button {
-    /* Use box-shadow instead of border so the text isn't offset */
-    /* box-shadow: inset 0 -3px transparent; */
-    /* Avoid rounded borders under each button name */
     border: none;
-    /* color: @black; */
     border-radius: 0;
     padding: 0 12px;
 }
@@ -57,11 +33,9 @@ button:hover {
     box-shadow: inherit;
     text-shadow: inherit;
     background: inherit;
-    /* box-shadow: inset 0 -3px #ffffff; */
 }
 
 #workspaces button {
-    /* background-color: transparent; */
     color: @white;
     padding: 0;
     min-width: 0;
@@ -76,7 +50,6 @@ button:hover {
 #workspaces button.active {
     background-color: @white;
     color: @black;
-    /* box-shadow: inset 0 -3px #ffffff; */
 }
 
 #workspaces button.urgent {
@@ -84,34 +57,9 @@ button:hover {
     color: @black;
 }
 
-/* #clock, */
-/* #battery, */
-/* #network, */
-/* #pulseaudio, */
-/* #tray { */
-/*     padding: 0 10px; */
-/* } */
-
-/* #window, */
-/* #workspaces { */
-/*     margin: 0 4px; */
-/* } */
-
-/* If workspaces is the leftmost module, omit left margin */
-/* .modules-left>widget:first-child>#workspaces { */
-/*     margin-left: 0; */
-/* } */
-
-/* If workspaces is the rightmost module, omit right margin */
-/* .modules-right>widget:last-child>#workspaces { */
-/*     margin-right: 0; */
-/* } */
-
 #custom-power {
     color: @white;
-    /* font-weight: 700; */
     padding: 0 8px;
-    /* background-color: @white; */
 }
 
 #clock {
@@ -127,24 +75,16 @@ button:hover {
 #network {
     color: @white;
     padding: 0 8px;
-    /* background-color: #2980b9; */
 }
 
 #network.disconnected {
-    color: @white;
-    padding: 0 8px;
-    /* background-color: @red; */
+    color: @red;
 }
 
 #wireplumber {
     padding: 0 8px;
     color: @white;
 }
-
-/* #wireplumber.muted { */
-/*     padding: 0 10px; */
-/*     color: @red; */
-/* } */
 
 #custom-platform-profile {
     color: @white;
@@ -154,18 +94,13 @@ button:hover {
 #language {
     color: @white;
     padding: 0 8px;
-    /* margin: 0 5px; */
-    /* min-width: 16px; */
 }
-
-/* #keyboard-state {} */
 
 #keyboard-state>.locked {
     padding: 0 2px;
     color: @black;
     background-color: @red;
 }
-
 
 #tray {
     padding: 0 8px;
@@ -197,7 +132,6 @@ button:hover {
     color: @yellow;
 }
 
-/* Opaque tooltip (Adwaita defaults to rgba(0,0,0,0.8)) */
 tooltip.background {
     background-color: @black;
     border: 1px solid @grey;
