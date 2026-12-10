@@ -78,7 +78,7 @@ docker run -d --name "$CONTAINER" --hostname "$CONTAINER" \
   -v /var/lib/k0s -v /var/log/pods \
   --tmpfs /run \
   --privileged \
-  -p 6443:6443 \
+  --network host \
   "$IMAGE"
 
 log "Waiting for Kubernetes API + node readiness..."

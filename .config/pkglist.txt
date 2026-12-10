@@ -13,7 +13,6 @@ chrony-dinit
 cliphist
 cryptsetup
 cryptsetup-dinit
-dash
 dhcpcd-dinit
 dinit
 discord
@@ -36,6 +35,7 @@ intel-ucode
 iwd-dinit
 jq
 k9s
+kubectl
 kvantum
 libnotify
 libreoffice-fresh
@@ -73,6 +73,7 @@ ripgrep
 rofimoji
 seatd
 sof-firmware
+steam
 sunshine
 swaylock
 tailscale-dinit

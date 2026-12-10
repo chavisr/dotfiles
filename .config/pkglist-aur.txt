@@ -1,8 +1,6 @@
-dashbinsh
 filmcraft-bin
 go-grip
 iwmenu
 paru
-steamcmd
 wbg
 xcursor-simp1e-dark
