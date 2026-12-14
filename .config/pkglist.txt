@@ -62,7 +62,9 @@ openssh
 papirus-icon-theme
 pcmanfm
 pipewire-alsa
+pipewire-dinit
 pipewire-pulse
+pipewire-pulse-dinit
 presenterm
 qemu-full
 qt6ct
@@ -86,6 +88,7 @@ trash-cli
 tree
 ttf-jetbrains-mono
 ttf-jetbrains-mono-nerd
+turnstile-dinit
 unp
 unrar
 unzip
@@ -96,6 +99,7 @@ wev
 wget
 wiremix
 wireplumber
+wireplumber-dinit
 wl-clipboard
 wl-mirror
 xdg-desktop-portal-gtk

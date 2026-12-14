@@ -305,9 +305,9 @@ layout {
 // See the binds section below for more spawn examples.
 
 // spawn-at-startup "foot" "--server"
-spawn-at-startup "pipewire"
-spawn-at-startup "wireplumber"
-spawn-at-startup "pipewire-pulse"
+// spawn-at-startup "pipewire"
+// spawn-at-startup "wireplumber"
+// spawn-at-startup "pipewire-pulse"
 spawn-at-startup "waybar"
 spawn-at-startup "cliphist" "wipe"
 spawn-at-startup "wl-paste" "--watch" "cliphist" "store"
