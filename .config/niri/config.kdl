@@ -311,12 +311,13 @@ layout {
 spawn-at-startup "waybar"
 spawn-at-startup "cliphist" "wipe"
 spawn-at-startup "wl-paste" "--watch" "cliphist" "store"
+spawn-at-startup "/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1"
 // spawn-at-startup "rfkill" "block" "bluetooth"
 
 // To run a shell command (with variables, pipes, etc.), use spawn-sh-at-startup:
 // spawn-sh-at-startup "wbg -s $HOME/.wallpaper"
 spawn-sh-at-startup "wbg -s \"$(find $HOME/.config/wallpaper -type f | shuf -n 1)\""
-spawn-sh-at-startup "mini-polkit fuzzel --config=$HOME/.config/fuzzel/askpass.ini --dmenu --password --prompt-only="
+// spawn-sh-at-startup "mini-polkit fuzzel --config=$HOME/.config/fuzzel/askpass.ini --dmenu --password --prompt-only="
 
 hotkey-overlay {
     // Uncomment this line to disable the "Important Hotkeys" pop-up at startup.

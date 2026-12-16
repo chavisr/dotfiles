@@ -65,6 +65,7 @@ pipewire-alsa
 pipewire-dinit
 pipewire-pulse
 pipewire-pulse-dinit
+polkit-gnome
 presenterm
 qemu-full
 qt6ct
