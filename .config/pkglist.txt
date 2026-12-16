@@ -80,7 +80,6 @@ sof-firmware
 steam
 sunshine
 swaylock
-tailscale-dinit
 tlp
 tlp-dinit
 transmission-qt
