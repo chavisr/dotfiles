@@ -1,0 +1,1 @@
+SUBSYSTEM=="power_supply", ACTION=="change", KERNEL=="AC", TEST=="/usr/bin/pkill", RUN+="/usr/bin/pkill -SIGRTMIN+8 -u chavi -x waybar"

@@ -1,0 +1,1 @@
+SUBSYSTEM=="drm", ACTION=="change", KERNEL=="card[0-9]*", ENV{HOTPLUG}=="1", TEST=="/usr/bin/hdmi-hook", RUN+="/usr/bin/hdmi-hook"

@@ -1,0 +1,143 @@
+@define-color black #1e222a;
+@define-color white #abb2bf;
+@define-color red #e06c75;
+@define-color teal #56b6c2;
+@define-color yellow #e5c07b;
+@define-color grey #353b45;
+@define-color green #98c379;
+
+* {
+    font-family: 'JetBrains Mono Nerd Font', 'Noto Sans Thai', 'Noto Sans Mono CJK JP';
+    font-size: 12px;
+}
+
+window#waybar {
+    background-color: @black;
+    color: @white;
+    transition-property: background-color;
+    transition-duration: .5s;
+}
+
+window#waybar.hidden {
+    opacity: 0.2;
+}
+
+button {
+    border: none;
+    border-radius: 0;
+    padding: 0 12px;
+}
+
+/* https://github.com/Alexays/Waybar/wiki/FAQ#the-workspace-buttons-have-a-strange-hover-effect */
+button:hover {
+    box-shadow: inherit;
+    text-shadow: inherit;
+    background: inherit;
+}
+
+#workspaces button {
+    color: @white;
+    padding: 0;
+    min-width: 0;
+    min-height: 0;
+}
+
+#workspaces button label {
+    min-width: 24px;
+}
+
+#workspaces button.focused,
+#workspaces button.active {
+    background-color: @white;
+    color: @black;
+}
+
+#workspaces button.urgent {
+    background-color: @red;
+    color: @black;
+}
+
+#custom-power {
+    color: @white;
+    padding: 0 8px;
+}
+
+#clock {
+    color: @white;
+    padding: 0 8px;
+}
+
+#battery {
+    color: @white;
+    padding: 0 8px;
+}
+
+#network {
+    color: @white;
+    padding: 0 8px;
+}
+
+#network.disconnected {
+    color: @red;
+}
+
+#wireplumber {
+    padding: 0 8px;
+    color: @white;
+}
+
+#custom-platform-profile {
+    color: @white;
+    padding: 0 8px;
+}
+
+#language {
+    color: @white;
+    padding: 0 8px;
+}
+
+#keyboard-state>.locked {
+    padding: 0 2px;
+    color: @black;
+    background-color: @red;
+}
+
+#tray {
+    padding: 0 8px;
+}
+
+#tray>.passive {
+    -gtk-icon-effect: dim;
+}
+
+#tray>.needs-attention {
+    -gtk-icon-effect: highlight;
+    background-color: @red;
+}
+
+#custom-tickers {
+    color: @white;
+    padding: 0 10px;
+}
+
+#custom-tickers.up {
+    color: @green;
+}
+
+#custom-tickers.down {
+    color: @red;
+}
+
+#custom-tickers.neutral {
+    color: @yellow;
+}
+
+tooltip.background {
+    background-color: @black;
+    border: 1px solid @grey;
+}
+
+tooltip,
+tooltip * {
+    color: @white;
+}
